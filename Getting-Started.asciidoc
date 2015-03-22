@@ -1,0 +1,22 @@
+== Introduce about androtools
+I started this androtools project for the DFRWS 2015 Digital Forensic Challenge.
+androtools is Android malware static & dynamic analysis tool optimized for automated analysis.
+This work was motivated observing real-world needs for Police Officer and Malware Analysts who want to quickly check the malware's specifics and detect type of Android malware briefly. This androtools supports Automated action in dynamic analysis which analyst don't need to click button or activate & deactivate Device Admin.
+
+== Specifics about androtools
+* Automated click, button detection, activate & deactivate Device Admin from Device
+* DEX class parse, string parse
+* IP, Email, URL Searching in DEX, SO File
+* APK File Similarity from user's analysis history (fuzzyhash)
+* APK Filetype Analysis
+* AndroidManifest.xml Information
+* Certification Information
+* String XML Information
+* Packet Data from Device
+* Application Data Section Read & Write status
+* Logcat Data when Application Run
+
+= User Guide
+== How to use
+
+

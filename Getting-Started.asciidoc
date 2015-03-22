@@ -16,10 +16,13 @@ This work was motivated observing real-world needs for Police Officer and Malwar
 * Application Data Section Read & Write status
 * Logcat Data when Application Run
 
+== about UIAutomator
+http://developer.android.com/tools/help/uiautomator/index.html[UIAutomator] is testing framework to test User Interface automatically. this automator analyze screen on device, get all resources such as Button, TextView, ListView.. etc and automatically make event to UI.
+
+
 = User Guide
 == How to use
 . git clone https://github.com/bunseokbot/androtools.git
-
 . python androtools.py <APK_MALWARE_FILE_PATH> <OUTPUT_HTML_PATH>
 Analysis Complete!
 

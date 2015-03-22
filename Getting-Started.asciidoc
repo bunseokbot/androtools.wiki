@@ -18,5 +18,15 @@ This work was motivated observing real-world needs for Police Officer and Malwar
 
 = User Guide
 == How to use
+. git clone https://github.com/bunseokbot/androtools.git
 
+. python androtools.py <APK_MALWARE_FILE_PATH> <OUTPUT_HTML_PATH>
+Analysis Complete!
 
+== Pre-Install
+* analyst have to install tcpdump in Android Virtual Device and ssdeep in Environment
+
+== Acknowledgments
+* Powered by Android Debug Bridge and https://github.com/jasta/android-dev-tools/blob/master/proclogcat[proclogcat]
+* To Sangsup-Lee for advising in this challenge
+* To http://sejongssg.kr[Sejong Security Group in Sejong University] for supporting space to analyze, develop

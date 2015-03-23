@@ -1,5 +1,4 @@
 == Introduce about androtools
-I started this androtools project for the DFRWS 2015 Digital Forensic Challenge.
 androtools is Android malware static & dynamic analysis tool optimized for automated analysis.
 This work was motivated observing real-world needs for Police Officer and Malware Analysts who want to quickly check the malware's specifics and detect type of Android malware briefly. This androtools supports Automated action in dynamic analysis which analyst don't need to click button or activate & deactivate Device Admin. This total action only cost less then 1 minutes
 

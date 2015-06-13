@@ -32,3 +32,10 @@ Analysis Complete!
 * Powered by Android Debug Bridge and https://github.com/jasta/android-dev-tools/blob/master/proclogcat[proclogcat]
 * To Sangsup-Lee for advising in this challenge
 * To http://sejongssg.kr[Sejong Security Group in Sejong University] for supporting space to analyze, develop
+
+== About Developer
+* Kim Namjun (@bunseokbot)
+* CTO in http://uproot.co.kr[UpRoot Company] 
+* Staff member of zizeon Hacker Group
+* KITRI Best of the Best 3rd Advanced Student, Major of Digital Forensic
+* Malware Analysis, Android System Analysis, Automated Action, System Vulnerability, Cyber Crime
